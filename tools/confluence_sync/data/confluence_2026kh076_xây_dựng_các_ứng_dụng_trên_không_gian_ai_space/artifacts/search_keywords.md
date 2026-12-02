@@ -146,3 +146,18 @@ Danh sách phẳng để AI tìm nhanh khi gặp CROSS-REF:
 - **[AI Space 7.0.0 - B.Assets] Tờ trình triển khai** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3034421717/AI+Space+7.0.0+-+B.Assets+T+tr+nh+tri+n+khai
 - **[AI Dashboard 6.0.0] Biên bản nghiệm thu nghiệp vụ** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3040248195/AI+Dashboard+6.0.0+Bi+n+b+n+nghi+m+thu+nghi+p+v
 - **[AI Dashboard 6.0.0] Tờ trình triển khai** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3046309951/AI+Dashboard+6.0.0+T+tr+nh+tri+n+khai
+- **[AI Space 8.0.0] Account** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050112033/AI+Space+8.0.0+Account
+- **[AI Space 8.0.0] Tờ trình triển khai nghiệp vụ** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050144842/AI+Space+8.0.0+T+tr+nh+tri+n+khai+nghi+p+v
+- **[AI Space 8.0.0] RSD** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050210281/AI+Space+8.0.0+RSD
+- **[AI Space 8.0.0] Source code** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050308651/AI+Space+8.0.0+Source+code
+- **[AI Space 8.0.0] SIT** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050407059/AI+Space+8.0.0+SIT
+- **[AI Space 8.0.0] Biên bản nghiệm thu ANBM** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050407079/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+ANBM
+- **[AI Space 8.0.0] Hướng dẫn cài đặt** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050538051/AI+Space+8.0.0+H+ng+d+n+c+i+t
+- **[AI Space 8.0.0] Tờ trình triển khai** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050538074/AI+Space+8.0.0+T+tr+nh+tri+n+khai
+- **[AI Space 8.0.0] Hướng dẫn sử dụng** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050734578/AI+Space+8.0.0+H+ng+d+n+s+d+ng
+- **[AI Space 8.0.0] Biên bản nghiệm thu nghiệp vụ** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050800130/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+nghi+p+v
+- **[AI Space 8.0.0] Biên bản nghiệm thu kỹ thuật** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050996626/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+k+thu+t
+- **[AI Space 8.0.0] Log tập trung** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051160583/AI+Space+8.0.0+Log+t+p+trung
+- **[AI Space 8.0.0] Scancode** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051291446/AI+Space+8.0.0+Scancode
+- **[AI Space 8.0.0] Bộ cài** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051291466/AI+Space+8.0.0+B+c+i
+- **[AI Space 8.0.0] Tài liệu thiết kế chi tiết** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051683934/AI+Space+8.0.0+T+i+li+u+thi+t+k+chi+ti+t
