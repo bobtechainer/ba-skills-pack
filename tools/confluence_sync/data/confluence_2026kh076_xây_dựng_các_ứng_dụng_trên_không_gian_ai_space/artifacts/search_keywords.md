@@ -153,7 +153,6 @@ Danh sách phẳng để AI tìm nhanh khi gặp CROSS-REF:
 - **[AI Space 8.0.0] SIT** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050407059/AI+Space+8.0.0+SIT
 - **[AI Space 8.0.0] Biên bản nghiệm thu ANBM** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050407079/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+ANBM
 - **[AI Space 8.0.0] Hướng dẫn cài đặt** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050538051/AI+Space+8.0.0+H+ng+d+n+c+i+t
-- **[AI Space 8.0.0] Tờ trình triển khai** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050538074/AI+Space+8.0.0+T+tr+nh+tri+n+khai
 - **[AI Space 8.0.0] Hướng dẫn sử dụng** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050734578/AI+Space+8.0.0+H+ng+d+n+s+d+ng
 - **[AI Space 8.0.0] Biên bản nghiệm thu nghiệp vụ** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050800130/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+nghi+p+v
 - **[AI Space 8.0.0] Biên bản nghiệm thu kỹ thuật** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3050996626/AI+Space+8.0.0+Bi+n+b+n+nghi+m+thu+k+thu+t
