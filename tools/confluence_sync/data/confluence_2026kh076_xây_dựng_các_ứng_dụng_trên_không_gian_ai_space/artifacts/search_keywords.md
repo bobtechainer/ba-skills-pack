@@ -160,3 +160,4 @@ Danh sách phẳng để AI tìm nhanh khi gặp CROSS-REF:
 - **[AI Space 8.0.0] Scancode** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051291446/AI+Space+8.0.0+Scancode
 - **[AI Space 8.0.0] Bộ cài** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051291466/AI+Space+8.0.0+B+c+i
 - **[AI Space 8.0.0] Tài liệu thiết kế chi tiết** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3051683934/AI+Space+8.0.0+T+i+li+u+thi+t+k+chi+ti+t
+- **[AI Dashboard 6.0.0] Biên bản triển khai** → https://bidv-vn.atlassian.net/wiki/spaces/KH0762026/pages/3058565484/AI+Dashboard+6.0.0+Bi+n+b+n+tri+n+khai
