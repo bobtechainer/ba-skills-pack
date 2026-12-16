@@ -486,8 +486,6 @@ Danh sách phẳng để AI tìm nhanh khi gặp CROSS-REF:
 - **PTTK** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/102334811/PTTK
 - **Mo hinh xac thuc tich hop Chatbot** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/172064868/Mo+hinh+xac+thuc+tich+hop+Chatbot
 - **Thông tin môi trường LTT (phục vụ ghi log và tra log)** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/191856950/Th+ng+tin+m+i+tr+ng+LTT+ph+c+v+ghi+log+v+tra+log
-- **(v2.0) Hệ thống Log tập trung ELK** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/191889699/v2.0+H+th+ng+Log+t+p+trung+ELK
-- **3. HDSD khai thác LTT sử dụng Kibana và Elasticsearch API** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/192119029/3.+HDSD+khai+th+c+LTT+s+d+ng+Kibana+v+Elasticsearch+API
 - **06. DATAHUB API** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/196149353/06.+DATAHUB+API
 - **Bảng mã lỗi Datahub** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/196149367/B+ng+m+l+i+Datahub
 - **Tài liệu đặc tả kỹ thuật realtime API** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/196149427/T+i+li+u+c+t+k+thu+t+realtime+API
@@ -501,4 +499,6 @@ Danh sách phẳng để AI tìm nhanh khi gặp CROSS-REF:
 - **DATAHUB External Connector API** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/196149671/DATAHUB+External+Connector+API
 - **DOAKA_VIEW: Lấy thông tin vay bảo lãnh từ DOKA*** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/196149685/DOAKA_VIEW+L+y+th+ng+tin+vay+b+o+l+nh+t+DOKA
 - **CIF007: Tính giới hạn tín dụng theo danh sách cif ( tối đa 100 cif 1 lần gọi)** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/199065842/CIF007+T+nh+gi+i+h+n+t+n+d+ng+theo+danh+s+ch+cif+t+i+a+100+cif+1+l+n+g+i
-- **2. HD Ứng dụng tích hợp LTT ELK** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/216137744/2.+HD+ng+d+ng+t+ch+h+p+LTT+ELK
+- **Danh sách tiêu chuẩn ghi log đã được ban hành** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/216137744/Danh+s+ch+ti+u+chu+n+ghi+log+c+ban+h+nh
+- **2. Quy trình từ Khảo sát, PTTK đến nghiệm thu triển khai Product** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/216137809/2.+Quy+tr+nh+t+Kh+o+s+t+PTTK+n+nghi+m+thu+tri+n+khai+Product
+- **4. Các cách thức tích hợp log tập trung** → https://bidv-vn.atlassian.net/wiki/spaces/WIKI/pages/216137879/4.+C+c+c+ch+th+c+t+ch+h+p+log+t+p+trung
